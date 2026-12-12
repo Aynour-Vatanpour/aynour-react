@@ -1,0 +1,42 @@
+.navbar {
+    background-color: #ffffff;
+    padding: 18px 0;
+    box-shadow: 0 2px 15px rgba(65, 64, 64, 0.9);
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 800;
+    color: #6c63ff;
+    letter-spacing: 2px;
+}
+
+.logo:hover {
+    color: #5148d8;
+}
+
+.navList {
+    gap: 20px;
+}
+
+.navLink {
+    color: #69b5d9 !important;
+    font-size: 15px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.navLink:hover {
+    color: #6c63ff !important;
+}
+
+@media (max-width: 991px) {
+    .navList {
+        gap: 5px;
+        padding-top: 15px;
+    }
+
+    .navLink {
+        padding: 10px 0 !important;
+    }
+}

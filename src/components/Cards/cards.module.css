@@ -1,0 +1,102 @@
+.cardsSection {
+    padding: 80px 0;
+    background-color: #ffffff;
+}
+
+.sectionTitle {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.sectionTitle h2 {
+    font-size: 34px;
+    font-weight: 800;
+    color: #292640;
+}
+
+.sectionTitle p {
+    color: #888;
+    margin-top: 10px;
+}
+
+.card {
+    height: 100%;
+    background-color: #fff;
+    border: 1px solid #eee;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+.card:hover img {
+    transform: scale(1.05);
+}
+
+.cardInfo {
+    padding: 20px;
+}
+
+.cardInfo h3 {
+    font-size: 21px;
+    font-weight: 700;
+    color: #292640;
+}
+
+.cardInfo p {
+    color: #888;
+    font-size: 14px;
+    line-height: 1.7;
+    min-height: 45px;
+}
+
+.cardBottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.cardBottom span {
+    color: #d642cc;
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.cardBottom button {
+    background-color: #ff63cb;
+    color: white;
+    border: none;
+    padding: 9px 16px;
+    border-radius: 7px;
+    transition: 0.3s;
+}
+
+.cardBottom button:hover {
+    background-color: #ca48d8;
+}
+
+@media (max-width: 576px) {
+    .cardsSection {
+        padding: 50px 0;
+    }
+
+    .sectionTitle h2 {
+        font-size: 28px;
+    }
+
+    .card img {
+        height: 210px;
+    }
+}
